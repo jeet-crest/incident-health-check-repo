@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7c728bb3834322104a5bb5b6feaad36e" label="Incident Health Score" max_length="40" name="x_1811944_incident_incident_health_score" type="collection">
+        <element label="Last evaluated" max_length="40" name="last_evaluated" type="glide_date_time"/>
+        <element label="incident" max_length="32" name="incident" reference="incident" type="reference"/>
+        <element label="Escalation needed" max_length="40" name="escalation_needed" type="boolean"/>
+        <element label="score" max_length="40" name="score" type="integer"/>
+        <index name="index">
+            <element name="incident"/>
+        </index>
+    </element>
+</database>

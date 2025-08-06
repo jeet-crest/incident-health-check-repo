@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1811944_incident.IncidentHealthCalculator</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>IncidentHealthCalculator</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var IncidentHealthCalculator = Class.create();
+IncidentHealthCalculator.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    evaluate: function() {
+        var incidentId = this.getParameter('sysparm_incident_id');
+        var inc = new GlideRecord('incident');
+        if (!inc.get(incidentId)) return;
+
+        var score = 100 - (parseInt(inc.priority) * 10);
+        var ageInHours = gs.dateDiff(inc.opened_at, gs.nowDateTime(), true) / 3600;
+        score -= Math.floor(ageInHours);
+
+        var escalation = score < 50;
+
+        var health = new GlideRecord('u_incident_health_score');
+        health.addQuery('incident', inc.sys_id);
+        health.query();
+
+        if (health.next()) {
+            health.score = score;
+            health.last_evaluated = gs.nowDateTime();
+            health.escalation_needed = escalation;
+            health.update();
+        } else {
+            health.initialize();
+            health.incident = inc.sys_id;
+            health.score = score;
+            health.last_evaluated = gs.nowDateTime();
+            health.escalation_needed = escalation;
+            health.insert();
+        }
+        return score;
+    },
+    type: 'IncidentHealthCalculator'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 06:33:39</sys_created_on>
+        <sys_id>95cccf33838322104a5bb5b6feaad3d4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>IncidentHealthCalculator</sys_name>
+        <sys_package display_value="Incident Health Monitor" source="x_1811944_incident">52aa7e3b830322104a5bb5b6feaad325</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Incident Health Monitor">52aa7e3b830322104a5bb5b6feaad325</sys_scope>
+        <sys_update_name>sys_script_include_95cccf33838322104a5bb5b6feaad3d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 06:34:13</sys_updated_on>
+    </sys_script_include>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>95cccf33838322104a5bb5b6feaad3d4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 06:33:38</sys_created_on>
+        <sys_id>af8d0f73838322104a5bb5b6feaad309</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 06:33:38</sys_updated_on>
+        <table>sys_script_include</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

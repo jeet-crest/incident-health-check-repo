@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="DELETE">
+        <active>true</active>
+        <hint/>
+        <name>New Incident Health Score</name>
+        <order/>
+        <roles>x_1811944_incident.incident_health_score_user</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 05:42:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>99e103b3834322104a5bb5b6feaad3dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Incident Health Score</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Incident Health Monitor" source="x_1811944_incident">52aa7e3b830322104a5bb5b6feaad325</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Incident Health Monitor">52aa7e3b830322104a5bb5b6feaad325</sys_scope>
+        <sys_update_name>sys_ui_application_99e103b3834322104a5bb5b6feaad3dc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 05:42:42</sys_updated_on>
+    </sys_ui_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Incident Health Monitor">52aa7e3b830322104a5bb5b6feaad325</application>
+        <file_path/>
+        <instance_id>26e21e2a1ba63550ba5ceb9b2d4bcb0f</instance_id>
+        <instance_name>dev217604</instance_name>
+        <name>sys_ui_application_99e103b3834322104a5bb5b6feaad3dc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application"><sys_ui_application action="INSERT_OR_UPDATE"><active>true</active><hint/><name>New Incident Health Score</name><order/><roles>x_1811944_incident.incident_health_score_user</roles><sys_class_name>sys_ui_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-06 05:42:42</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>99e103b3834322104a5bb5b6feaad3dc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>New Incident Health Score</sys_name><sys_overrides/><sys_package display_value="Incident Health Monitor" source="x_1811944_incident">52aa7e3b830322104a5bb5b6feaad325</sys_package><sys_policy/><sys_scope display_value="Incident Health Monitor">52aa7e3b830322104a5bb5b6feaad325</sys_scope><sys_update_name>sys_ui_application_99e103b3834322104a5bb5b6feaad3dc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-06 05:42:42</sys_updated_on></sys_ui_application></record_update>]]></payload>
+        <payload_hash>799461116</payload_hash>
+        <record_name>New Incident Health Score</record_name>
+        <reverted_from/>
+        <source>65f04b7b830322104a5bb5b6feaad321</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 05:42:42</sys_created_on>
+        <sys_id>1de103b3834322104a5bb5b6feaad3df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1987de73bdc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 05:42:42</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>dde103b3974322105739e053207db6de</update_guid>
+        <update_guid_history>dde103b3974322105739e053207db6de:799461116</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 05:44:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_application">sys_ui_application</sys_db_object>
+        <sys_id>07a43a08ac1b4ab29dfcf51741367229</sys_id>
+        <sys_metadata>99e103b3834322104a5bb5b6feaad3dc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Incident Health Score</sys_name>
+        <sys_package display_value="Incident Health Monitor" source="x_1811944_incident">52aa7e3b830322104a5bb5b6feaad325</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Incident Health Monitor">52aa7e3b830322104a5bb5b6feaad325</sys_scope>
+        <sys_scope_delete display_value="">309ca986bcbb4c04b78cd27c0b75ff90</sys_scope_delete>
+        <sys_update_name>sys_ui_application_99e103b3834322104a5bb5b6feaad3dc</sys_update_name>
+        <sys_update_version display_value="sys_ui_application_99e103b3834322104a5bb5b6feaad3dc">1de103b3834322104a5bb5b6feaad3df</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 05:44:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
